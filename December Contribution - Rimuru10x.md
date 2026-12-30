@@ -29,22 +29,23 @@ Account overview (X analytics, December 2026):
 
 Sorted by engagement, high to low.
 
-Original posts (13, including 1 X Article also listed under CC):
+Original posts (14, including 1 X Article also listed under CC):
 1. https://x.com/rim_10x/status/2129767317680898212 - 717 views
 2. https://x.com/rim_10x/status/2135168231342252277 - 326 views
-3. https://x.com/rim_10x/status/2133867890474713361 - 376 views
-4. https://x.com/rim_10x/status/2128171778682085688 - 196 views
-5. https://x.com/rim_10x/status/2136272145798119930 - 279 views
-6. https://x.com/rim_10x/status/2136117592557519137 - 222 views
-7. https://x.com/rim_10x/status/2130548735885320655 - 277 views
-8. https://x.com/rim_10x/status/2131188441635541200 - 225 views
-9. https://x.com/rim_10x/status/2128330047958434092 - 230 views
-10. https://x.com/rim_10x/status/2132434631811338666 - 238 views
-11. https://x.com/rim_10x/status/2128488839450956287 - 265 views
-12. https://x.com/rim_10x/status/2127574667997352440 - 120 views
-13. https://x.com/rim_10x/status/2136677323172888931 - 24 views
+3. https://x.com/rim_10x/status/2137588677287313828 - 427 views
+4. https://x.com/rim_10x/status/2133867890474713361 - 376 views
+5. https://x.com/rim_10x/status/2128171778682085688 - 196 views
+6. https://x.com/rim_10x/status/2136272145798119930 - 279 views
+7. https://x.com/rim_10x/status/2136117592557519137 - 222 views
+8. https://x.com/rim_10x/status/2130548735885320655 - 277 views
+9. https://x.com/rim_10x/status/2131188441635541200 - 225 views
+10. https://x.com/rim_10x/status/2128330047958434092 - 230 views
+11. https://x.com/rim_10x/status/2132434631811338666 - 238 views
+12. https://x.com/rim_10x/status/2128488839450956287 - 265 views
+13. https://x.com/rim_10x/status/2127574667997352440 - 120 views
+14. https://x.com/rim_10x/status/2136677323172888931 - 24 views
 
-Total views: 3,495
+Total views: 3,922
 
 Replies (8):
 1. https://x.com/rim_10x/status/2128483664115982356
@@ -75,6 +76,7 @@ DOC - Tagalog translation of the official Orbinum Network documentation (https:/
 DOC - Notion publications:
   * Orbinum's post-quantum shielded pool: design choices and benchmarks, published 11 Dec 2026: https://three-mandrill-e9b.notion.site/401ce273a3c780eabb09d7dfdc98d2f4
   * Orbinum's fee model, Tagalog translation, published 25 Dec 2026: https://three-mandrill-e9b.notion.site/Orbinum-s-fee-model-441ce273a3c781569b59d254c7f4fb84
+  * Orbinum Network: 2026 Recap, published 29 Dec 2026: https://three-mandrill-e9b.notion.site/Orbinum-Network-2026-Recap-443ce273a3c78104900ade054b55ad51
 
 ### Confirmation
 
