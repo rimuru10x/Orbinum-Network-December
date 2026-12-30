@@ -29,7 +29,7 @@ Account overview (X analytics, December 2026):
 
 Sorted by engagement, high to low.
 
-Original posts (14, including 1 X Article also listed under CC):
+Original posts (15, including 1 X Article also listed under CC):
 1. https://x.com/rim_10x/status/2129767317680898212 - 717 views
 2. https://x.com/rim_10x/status/2135168231342252277 - 326 views
 3. https://x.com/rim_10x/status/2137588677287313828 - 427 views
@@ -44,8 +44,9 @@ Original posts (14, including 1 X Article also listed under CC):
 12. https://x.com/rim_10x/status/2128488839450956287 - 265 views
 13. https://x.com/rim_10x/status/2127574667997352440 - 120 views
 14. https://x.com/rim_10x/status/2136677323172888931 - 24 views
+15. https://x.com/rim_10x/status/2138136135344021898 - 14 views
 
-Total views: 3,922
+Total views: 3,936
 
 Replies (9):
 1. https://x.com/rim_10x/status/2128483664115982356
