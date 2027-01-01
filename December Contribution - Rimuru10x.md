@@ -29,7 +29,7 @@ Account overview (X analytics, December 2026):
 
 Sorted by engagement, high to low.
 
-Original posts (15, including 1 X Article also listed under CC):
+Original posts (16, including 2 X Articles also listed under CC):
 1. https://x.com/rim_10x/status/2129767317680898212 - 717 views
 2. https://x.com/rim_10x/status/2135168231342252277 - 326 views
 3. https://x.com/rim_10x/status/2137588677287313828 - 427 views
@@ -45,8 +45,9 @@ Original posts (15, including 1 X Article also listed under CC):
 13. https://x.com/rim_10x/status/2127574667997352440 - 120 views
 14. https://x.com/rim_10x/status/2136677323172888931 - 24 views
 15. https://x.com/rim_10x/status/2138136135344021898 - 14 views
+16. https://x.com/rim_10x/status/2138724680039362885 - 121 views
 
-Total views: 3,936
+Total views: 4,057
 
 Replies (9):
 1. https://x.com/rim_10x/status/2128483664115982356
@@ -71,6 +72,11 @@ CC - X Article: Hidden on the Chain, Provable to the Person You Paid
   * https://x.com/rim_10x/status/2136272145798119930
   * https://x.com/i/article/2136270922579673088
   * Public stats (26 Dec 2026, Asia/Manila): 279 impressions, 10 likes, 0 replies, 3 reposts, 0 quotes, 0 bookmarks
+
+CC - X Article: Orbinum Network 2026 Recap
+  * https://x.com/rim_10x/status/2138724680039362885
+  * https://x.com/i/article/2138138026694037504
+  * Public stats (1 Jan 2027, Asia/Manila): 121 impressions, 2 likes, 0 replies, 0 reposts, 0 quotes, 0 bookmarks
 
 DOC - Tagalog translation of the official Orbinum Network documentation (https://docs.orbinum.network/), 105 pages including the root, published 3 Dec 2026:
   * https://three-mandrill-e9b.notion.site/Orbinum-Docs-Tagalog-42bce273a3c781acb6cfcb570ed4cf66
